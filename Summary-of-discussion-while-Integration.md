@@ -17,4 +17,4 @@ Characters sent from PowerHand to Alien:
 | Normal/Active | R->G->B| Rainbow |
 | Data send(powerhand to alien) | BlueishGreen(0,127,34) | Progressive |
 ***
-The LEDs + eyes in Alien will show what Alien is feeling and LEDs in PowerHand will show what the animal is feeling whom Alien is interacting with.
+The LEDs + eyes in Alien will show what the animal/plant is feeling.
