@@ -15,6 +15,7 @@ Characters sent from PowerHand to Alien:
 | Sleepy | Aqua(0,255,255) | Breathing |
 | Surprised | Orange (255,165,0) | Blink |
 | Normal/Active | R->G->B| Rainbow |
+| Low Power | red | Blink |
 | Data send(powerhand to alien) | BlueishGreen(0,127,34) | Progressive |
 ***
 The LEDs + eyes in Alien will show what the animal/plant is feeling.
